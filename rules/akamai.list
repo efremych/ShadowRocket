@@ -1,12 +1,12 @@
 # NAME: akamai
 # AUTHOR: MetaCubeX (converted by efremych)
 # REPO: https://github.com/efremych/ShadowRocket
-# UPDATED: 2026-11-28 11:43:35
+# UPDATED: 2026-11-29 11:24:09
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/akamai.list + https://github.com/toneywhitez/zkeen_rules/releases/latest/download/akamai_ips.list
 # DOMAIN: 0
 # DOMAIN-SUFFIX: 81
-# IP-CIDR: 382
-# TOTAL: 463
+# IP-CIDR: 381
+# TOTAL: 462
 
 DOMAIN-SUFFIX,ak1.net
 DOMAIN-SUFFIX,aka-ai.com
@@ -426,7 +426,6 @@ IP-CIDR,2001:418:4001:4::/64
 IP-CIDR,2001:428:2001:205::/64
 IP-CIDR,2001:559:19:e000::/64
 IP-CIDR,2001:57a:102::/47
-IP-CIDR,2001:590:2005:200::/56
 IP-CIDR,2001:5a0:4402::/48
 IP-CIDR,2001:668:108::/48
 IP-CIDR,2001:c38:500a::/48
