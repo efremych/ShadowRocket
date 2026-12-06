@@ -1,12 +1,12 @@
 # NAME: cdn77
 # AUTHOR: MetaCubeX (converted by efremych)
 # REPO: https://github.com/efremych/ShadowRocket
-# UPDATED: 2026-12-05 11:51:52
+# UPDATED: 2026-12-06 11:37:55
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cdn77.list + https://github.com/toneywhitez/zkeen_rules/releases/latest/download/cdn77_ips.list
 # DOMAIN: 0
 # DOMAIN-SUFFIX: 2
-# IP-CIDR: 218
-# TOTAL: 220
+# IP-CIDR: 221
+# TOTAL: 223
 
 DOMAIN-SUFFIX,cdn77.com
 DOMAIN-SUFFIX,cdn77.org
@@ -56,6 +56,8 @@ IP-CIDR,79.127.192.0/18
 IP-CIDR,83.94.68.0/24
 IP-CIDR,83.94.72.0/24
 IP-CIDR,83.94.74.0/24
+IP-CIDR,83.94.76.0/24
+IP-CIDR,83.94.78.0/24
 IP-CIDR,84.17.32.0/19
 IP-CIDR,84.20.4.0/22
 IP-CIDR,84.20.16.0/22
@@ -213,6 +215,7 @@ IP-CIDR,2a02:6ea0:800::/37
 IP-CIDR,2a02:6ea0:6100::/40
 IP-CIDR,2a02:6ea0:6200::/39
 IP-CIDR,2a02:6ea0:6400::/38
+IP-CIDR,2a02:6ea0:6800::/40
 IP-CIDR,2a02:6ea0:babe::/48
 IP-CIDR,2a02:6ea0:c000::/37
 IP-CIDR,2a02:6ea0:c800::/38
