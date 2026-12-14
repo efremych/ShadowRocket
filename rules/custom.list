@@ -1,12 +1,12 @@
 # NAME: custom
 # AUTHOR: efremych (converted by efremych)
 # REPO: https://github.com/efremych/ShadowRocket
-# UPDATED: 2026-12-13 17:13:51
+# UPDATED: 2026-12-14 18:22:15
 # SOURCE: https://raw.githubusercontent.com/efremych/mrs-rules/main/domain/custom.txt + https://raw.githubusercontent.com/efremych/mrs-rules/main/ip_cidr/custom.txt
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 83
+# DOMAIN-SUFFIX: 84
 # IP-CIDR: 14
-# TOTAL: 97
+# TOTAL: 98
 
 DOMAIN-SUFFIX,4pda.ru
 DOMAIN-SUFFIX,4pda.to
@@ -37,6 +37,7 @@ DOMAIN-SUFFIX,githubusercontent.com
 DOMAIN-SUFFIX,goodreads.com
 DOMAIN-SUFFIX,habr.com
 DOMAIN-SUFFIX,habrastorage.org
+DOMAIN-SUFFIX,hiden.live
 DOMAIN-SUFFIX,host.io
 DOMAIN-SUFFIX,hostup.se
 DOMAIN-SUFFIX,js.zi-scripts.com
