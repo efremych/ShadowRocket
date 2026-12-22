@@ -1,0 +1,70 @@
+name: Publish verified candidate to test branch only
+
+on:
+  push:
+    branches: [test/shadowrocket-rules-actions]
+    paths: ['.github/workflows/publish-test-candidate.yml']
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: shadowrocket-test-candidate
+  cancel-in-progress: false
+
+jobs:
+  publish-test-only:
+    if: github.ref == 'refs/heads/test/shadowrocket-rules-actions'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - name: Download exact successful dry-run artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = 'refs/heads/test/shadowrocket-rules-actions'
+          curl --proto '=https' --proto-redir '=https' --fail --location --retry 2 --max-time 180 \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            'https://api.github.com/repos/efremych/ShadowRocket/actions/artifacts/17559600664/zip' \
+            -o "$RUNNER_TEMP/candidate.zip"
+          echo "8b22a1a053547b7ddf39ee37cc35ba3632d0ef2ff3e59e5a47be6d0b99c84aed  $RUNNER_TEMP/candidate.zip" | sha256sum --check
+      - name: Copy only approved artifact files into test-rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os, re, zipfile
+          from pathlib import Path
+          with zipfile.ZipFile(Path(os.environ["RUNNER_TEMP"]) / "candidate.zip") as z:
+              report = json.loads(z.read("report.json"))
+              expected = {"adlist","adlist_full","akamai","amazon","cdn77","cdn_merged","cloudflare","custom","digitalocean","exclude_ads","fastly","google","hetzner","leaseweb","meta","oracle","ovh","ru","scaleway","telegram","vodafone","white_list"}
+              assert set(report["outputs"]) == expected
+              assert not any(v["shrink_warning"] for v in report["outputs"].values())
+              root = Path("test-rules")
+              assert not root.exists(), "test-rules already present; stop without overwriting"
+              for name in sorted(expected):
+                  p = root / "rules" / (name + ".list")
+                  p.parent.mkdir(parents=True, exist_ok=True)
+                  data = z.read("rules/" + name + ".list")
+                  assert data and data.startswith(b"# NAME:")
+                  p.write_bytes(data)
+              for name in ("source-counts.json", "report.json"):
+                  (root / name).write_bytes(z.read(name))
+          PY
+      - name: Commit candidate without touching production lists
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = 'refs/heads/test/shadowrocket-rules-actions'
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -- test-rules/
+          test -z "$(git diff --cached --name-only | grep -v '^test-rules/' || true)"
+          git diff --cached --stat
+          git commit -m 'Publish verified dry-run lists to test directory only'
+          git push origin HEAD:refs/heads/test/shadowrocket-rules-actions
