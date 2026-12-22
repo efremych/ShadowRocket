@@ -1,0 +1,56 @@
+name: Build Shadowrocket rules (validated dry-run)
+
+on:
+  push:
+    branches: [test/shadowrocket-rules-actions]
+    paths:
+      - '.github/workflows/build-rules.yml'
+      - 'scripts/**'
+      - 'tests/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: shadowrocket-rules-dry-run
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: python -m pip install -r scripts/requirements.txt
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Install verified Mihomo
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --proto '=https' --proto-redir '=https' --fail --location --retry 3 --connect-timeout 15 --max-time 300 \
+            -o mihomo.gz https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-linux-amd64-compatible-v1.19.35.gz
+          echo '798912cbd19709af3851cfa774870c60750f6475d78dbf3379b56c68cd81ed6f  mihomo.gz' | sha256sum --check
+          gzip -d mihomo.gz
+          chmod 755 mihomo
+          ./mihomo -v
+      - name: Generate and validate isolated candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m scripts.build_rules --baseline rules --out candidate --mihomo ./mihomo
+          git diff --exit-code -- config rules
+      - name: Upload candidate and report
+        uses: actions/upload-artifact@v4
+        with:
+          name: shadowrocket-rules-candidate
+          path: candidate/
+          if-no-files-found: error
+          retention-days: 7

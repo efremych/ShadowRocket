@@ -1,0 +1,29 @@
+# Provider identifiers (not source URLs); URLs are resolved in Stash.yaml.
+outputs:
+  custom: [custom@domain, custom@ipcidr]
+  meta: [meta@domain, meta@ipcidr]
+  telegram: [telegram@domain, telegram@ipcidr]
+  google: [google@domain, google@ipcidr]
+  ru: [ru@ipcidr]
+  adlist_full: [adlist@domain]
+  exclude_ads: [exclude_ads@domain]
+  white_list: [white_list@ipcidr]
+  akamai: [akamai@domain, akamai@ipcidr]
+  amazon: [amazon@domain, amazon@ipcidr]
+  cdn77: [cdn77@domain, cdn77@ipcidr]
+  cloudflare: [cloudflare@domain, cloudflare@ipcidr]
+  digitalocean: [digitalocean@domain, digitalocean@ipcidr]
+  fastly: [fastly@domain, fastly@ipcidr]
+  hetzner: [hetzner@domain, hetzner@ipcidr]
+  leaseweb: [leaseweb@ipcidr]
+  oracle: [oracle@domain, oracle@ipcidr]
+  ovh: [ovh@ipcidr]
+  scaleway: [scaleway@ipcidr]
+  vodafone: [vodafone@domain, vodafone@ipcidr]
+cdn: [akamai, amazon, cdn77, cloudflare, digitalocean, fastly, hetzner, leaseweb, oracle, ovh, scaleway, vodafone]
+asn: [39572]
+independent:
+  white_list@ipcidr:
+    url: https://raw.githubusercontent.com/efremych/mrs-rules/main/ip_cidr/white_list.txt
+    behavior: ipcidr
+    format: text
