@@ -1,0 +1,539 @@
+{
+  "compatibility_overbroad_exclusions": [],
+  "outputs": {
+    "adlist": {
+      "added": 5,
+      "changed": true,
+      "new": 239649,
+      "old": 239658,
+      "removed": 14,
+      "shrink_warning": false
+    },
+    "adlist_full": {
+      "added": 239665,
+      "changed": true,
+      "new": 239665,
+      "old": 0,
+      "removed": 0,
+      "shrink_warning": false
+    },
+    "akamai": {
+      "added": 2915,
+      "changed": true,
+      "new": 3159,
+      "old": 461,
+      "removed": 217,
+      "shrink_warning": false
+    },
+    "amazon": {
+      "added": 3322,
+      "changed": true,
+      "new": 7710,
+      "old": 6642,
+      "removed": 2254,
+      "shrink_warning": false
+    },
+    "cdn77": {
+      "added": 25,
+      "changed": true,
+      "new": 225,
+      "old": 225,
+      "removed": 25,
+      "shrink_warning": false
+    },
+    "cdn_merged": {
+      "added": 8692,
+      "changed": true,
+      "new": 19086,
+      "old": 14822,
+      "removed": 4428,
+      "shrink_warning": false
+    },
+    "cloudflare": {
+      "added": 80,
+      "changed": true,
+      "new": 986,
+      "old": 986,
+      "removed": 80,
+      "shrink_warning": false
+    },
+    "custom": {
+      "added": 2,
+      "changed": true,
+      "new": 93,
+      "old": 99,
+      "removed": 8,
+      "shrink_warning": false
+    },
+    "digitalocean": {
+      "added": 7,
+      "changed": true,
+      "new": 154,
+      "old": 154,
+      "removed": 7,
+      "shrink_warning": false
+    },
+    "exclude_ads": {
+      "added": 0,
+      "changed": false,
+      "new": 9,
+      "old": 9,
+      "removed": 0,
+      "shrink_warning": false
+    },
+    "fastly": {
+      "added": 38,
+      "changed": true,
+      "new": 104,
+      "old": 104,
+      "removed": 38,
+      "shrink_warning": false
+    },
+    "google": {
+      "added": 7725,
+      "changed": true,
+      "new": 7725,
+      "old": 0,
+      "removed": 0,
+      "shrink_warning": false
+    },
+    "hetzner": {
+      "added": 15,
+      "changed": true,
+      "new": 129,
+      "old": 129,
+      "removed": 15,
+      "shrink_warning": false
+    },
+    "leaseweb": {
+      "added": 1792,
+      "changed": true,
+      "new": 1792,
+      "old": 0,
+      "removed": 0,
+      "shrink_warning": false
+    },
+    "meta": {
+      "added": 45,
+      "changed": true,
+      "new": 682,
+      "old": 682,
+      "removed": 45,
+      "shrink_warning": false
+    },
+    "oracle": {
+      "added": 1420,
+      "changed": true,
+      "new": 2212,
+      "old": 1764,
+      "removed": 972,
+      "shrink_warning": false
+    },
+    "ovh": {
+      "added": 793,
+      "changed": true,
+      "new": 793,
+      "old": 0,
+      "removed": 0,
+      "shrink_warning": false
+    },
+    "ru": {
+      "added": 25492,
+      "changed": true,
+      "new": 25492,
+      "old": 0,
+      "removed": 0,
+      "shrink_warning": false
+    },
+    "scaleway": {
+      "added": 22,
+      "changed": true,
+      "new": 22,
+      "old": 0,
+      "removed": 0,
+      "shrink_warning": false
+    },
+    "telegram": {
+      "added": 4,
+      "changed": true,
+      "new": 33,
+      "old": 33,
+      "removed": 4,
+      "shrink_warning": false
+    },
+    "vodafone": {
+      "added": 259,
+      "changed": true,
+      "new": 1811,
+      "old": 1811,
+      "removed": 259,
+      "shrink_warning": false
+    },
+    "white_list": {
+      "added": 0,
+      "changed": false,
+      "new": 5907,
+      "old": 5907,
+      "removed": 0,
+      "shrink_warning": false
+    }
+  },
+  "override_requested": false,
+  "publish_ready": false,
+  "source_drops": [],
+  "sources": {
+    "adlist@domain": {
+      "behavior": "domain",
+      "count": 239665,
+      "format": "mrs",
+      "sha256": "ea841f8dc40ed02535be2c5dc29b9dc5789a54e8720dd7499ad6bb96abc8d017",
+      "types": {
+        "DOMAIN-SUFFIX": 239665
+      },
+      "url": "https://github.com/zxc-rv/ad-filter/releases/latest/download/adlist.mrs"
+    },
+    "akamai@domain": {
+      "behavior": "domain",
+      "count": 81,
+      "format": "mrs",
+      "sha256": "6ebd9e3ae6373811f6d7beafb78a5ceaf8336590838c486d55da8dc534a27530",
+      "types": {
+        "DOMAIN-SUFFIX": 81
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geosite/akamai.mrs"
+    },
+    "akamai@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 3078,
+      "format": "mrs",
+      "sha256": "05ff7699a743a0a1da3f50c9f516813b7fecaab1556dee20f2b42adb54f88e4f",
+      "types": {
+        "IP-CIDR": 1865,
+        "IP-CIDR6": 1213
+      },
+      "url": "https://github.com/PentiumB/CDN-RuleSet/releases/latest/download/akamai.mrs"
+    },
+    "amazon@domain": {
+      "behavior": "domain",
+      "count": 247,
+      "format": "mrs",
+      "sha256": "ea159f7916ad9cebf18c88bc37a56d3871607027089af254bcb44985a748bd23",
+      "types": {
+        "DOMAIN": 12,
+        "DOMAIN-SUFFIX": 235
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geosite/amazon.mrs"
+    },
+    "amazon@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 7463,
+      "format": "mrs",
+      "sha256": "629df473bc720a133f31d3bb66769ce1c0133acd458425f60086f1ad5aee9b5d",
+      "types": {
+        "IP-CIDR": 6172,
+        "IP-CIDR6": 1291
+      },
+      "url": "https://github.com/PentiumB/CDN-RuleSet/releases/latest/download/amazon.mrs"
+    },
+    "cdn77@domain": {
+      "behavior": "domain",
+      "count": 2,
+      "format": "mrs",
+      "sha256": "5e1263c153c8daa37450fa67ace5bdefe2d5c343a14d00c8788c4aae28478aea",
+      "types": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geosite/cdn77.mrs"
+    },
+    "cdn77@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 223,
+      "format": "mrs",
+      "sha256": "dd66eeb44d88c4d05810725004a2cd11d063178b548a172ea7a0b3beced56259",
+      "types": {
+        "IP-CIDR": 198,
+        "IP-CIDR6": 25
+      },
+      "url": "https://github.com/zxc-rv/zkeenip-rulesets/releases/latest/download/cdn77@ipcidr.mrs"
+    },
+    "cloudflare@domain": {
+      "behavior": "domain",
+      "count": 76,
+      "format": "mrs",
+      "sha256": "38cbac3280497704d1d7069693a099b7ee64ae73f48ca24efee40cafb9134b64",
+      "types": {
+        "DOMAIN-SUFFIX": 76
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geosite/cloudflare.mrs"
+    },
+    "cloudflare@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 910,
+      "format": "mrs",
+      "sha256": "69bf5d8fdf20f839f40a6f94866c7aadb8e4d9bcfb88af3a0add2a18e21c21cb",
+      "types": {
+        "IP-CIDR": 830,
+        "IP-CIDR6": 80
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geoip/cloudflare.mrs"
+    },
+    "custom@domain": {
+      "behavior": "domain",
+      "count": 85,
+      "format": "mrs",
+      "sha256": "d750ce17fdf75fa2383132c314f1861a05a173aba0b6c3b24664731505f66516",
+      "types": {
+        "DOMAIN-SUFFIX": 85
+      },
+      "url": "https://github.com/efremych/mrs-rules/raw/main/domain/custom.mrs"
+    },
+    "custom@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 8,
+      "format": "mrs",
+      "sha256": "c1585a98a28dc52afe219ef5dfd0543a31222e0e63c6d2363a74ea95b20ad0d4",
+      "types": {
+        "IP-CIDR": 8
+      },
+      "url": "https://github.com/efremych/mrs-rules/raw/main/ip_cidr/custom.mrs"
+    },
+    "digitalocean@domain": {
+      "behavior": "domain",
+      "count": 6,
+      "format": "mrs",
+      "sha256": "c64da8f97e853d0234c651a17df63cf52525476c09d2f35ecd6fcd3fb5fff63f",
+      "types": {
+        "DOMAIN-SUFFIX": 6
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geosite/digitalocean.mrs"
+    },
+    "digitalocean@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 148,
+      "format": "mrs",
+      "sha256": "dbb840ed70f446f2bee9f7f7b9ed5636bfc73c0a37b89c323e4a5c752511a1f0",
+      "types": {
+        "IP-CIDR": 141,
+        "IP-CIDR6": 7
+      },
+      "url": "https://github.com/zxc-rv/zkeenip-rulesets/releases/latest/download/digitalocean@ipcidr.mrs"
+    },
+    "exclude_ads@domain": {
+      "behavior": "domain",
+      "count": 9,
+      "format": "mrs",
+      "sha256": "9059b0a4650b07ab190da86aaef6dd1226ca4d0308135a1e438badb271bfbf04",
+      "types": {
+        "DOMAIN-SUFFIX": 9
+      },
+      "url": "https://github.com/efremych/mrs-rules/raw/main/domain/exclude_ads.mrs"
+    },
+    "fastly@domain": {
+      "behavior": "domain",
+      "count": 9,
+      "format": "mrs",
+      "sha256": "f05772e353d57fe95e1486f26d5488645c513e51c93c9e52b69758041edb94c5",
+      "types": {
+        "DOMAIN-SUFFIX": 9
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geosite/fastly.mrs"
+    },
+    "fastly@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 95,
+      "format": "mrs",
+      "sha256": "e72c95ebf4b4695236464d5b78b3a9cb56b4e2ffcbc6253142e87a55c89ccc98",
+      "types": {
+        "IP-CIDR": 57,
+        "IP-CIDR6": 38
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geoip/fastly.mrs"
+    },
+    "google@domain": {
+      "behavior": "domain",
+      "count": 1062,
+      "format": "mrs",
+      "sha256": "9ce4574d0e1077a565feef3c3f33de5ab50ac686c62738b039f5849c8db8a3e3",
+      "types": {
+        "DOMAIN": 219,
+        "DOMAIN-SUFFIX": 843
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geosite/google.mrs"
+    },
+    "google@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 6663,
+      "format": "mrs",
+      "sha256": "e21cf316f6b80ca670b41d52dce8eacd89c100e8da39cecde81411087055e7be",
+      "types": {
+        "IP-CIDR": 3035,
+        "IP-CIDR6": 3628
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geoip/google.mrs"
+    },
+    "hetzner@domain": {
+      "behavior": "domain",
+      "count": 15,
+      "format": "mrs",
+      "sha256": "06feaabe2b493de9347c8efb08e9607789dcd9146f3ad293f0d2eb078aa914bd",
+      "types": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 14
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geosite/hetzner.mrs"
+    },
+    "hetzner@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 114,
+      "format": "mrs",
+      "sha256": "981fcdf5233737d4f7f54e682c250e139d4260d265fbb8f96834eaa92ef86ad8",
+      "types": {
+        "IP-CIDR": 99,
+        "IP-CIDR6": 15
+      },
+      "url": "https://github.com/zxc-rv/zkeenip-rulesets/releases/latest/download/hetzner@ipcidr.mrs"
+    },
+    "leaseweb@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 1792,
+      "format": "mrs",
+      "sha256": "8f8dcf6b6f41baec5d8b14ef0688db69e989c953514ec871d90d94e36f4deb97",
+      "types": {
+        "IP-CIDR": 1223,
+        "IP-CIDR6": 569
+      },
+      "url": "https://github.com/zxc-rv/zkeenip-rulesets/releases/latest/download/leaseweb@ipcidr.mrs"
+    },
+    "meta@domain": {
+      "behavior": "domain",
+      "count": 557,
+      "format": "mrs",
+      "sha256": "b31f078d30d488cb746296dce1e218c714861b831eccb9c315f703adbdc2a561",
+      "types": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 555
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geosite/meta.mrs"
+    },
+    "meta@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 125,
+      "format": "mrs",
+      "sha256": "13cd2ca9c399938d9f0db0a4285c625ee0d30e8d76800e7396ff24941af05669",
+      "types": {
+        "IP-CIDR": 80,
+        "IP-CIDR6": 45
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geoip/facebook.mrs"
+    },
+    "oracle@domain": {
+      "behavior": "domain",
+      "count": 19,
+      "format": "mrs",
+      "sha256": "2d6908631f40743cfa9c37bac60818bbe18e67f100e465ae564e70d78e7de27f",
+      "types": {
+        "DOMAIN-SUFFIX": 19
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geosite/oracle.mrs"
+    },
+    "oracle@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 2193,
+      "format": "mrs",
+      "sha256": "d1e5d58e8a749991bec99af5277e5494e6713179c7b856bf6ab2231d231473aa",
+      "types": {
+        "IP-CIDR": 1565,
+        "IP-CIDR6": 628
+      },
+      "url": "https://github.com/PentiumB/CDN-RuleSet/releases/latest/download/oracle.mrs"
+    },
+    "ovh@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 793,
+      "format": "mrs",
+      "sha256": "db273d1b79fc919db37e088591f3c6b2dc8ba65875f8250b681ec46011f777d8",
+      "types": {
+        "IP-CIDR": 753,
+        "IP-CIDR6": 40
+      },
+      "url": "https://github.com/zxc-rv/zkeenip-rulesets/releases/latest/download/ovh@ipcidr.mrs"
+    },
+    "ru@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 25492,
+      "format": "mrs",
+      "sha256": "650abadf5b4fa14372a4a8f8b52d7b8a4bec4554b9cf8b09b71a640887dee183",
+      "types": {
+        "IP-CIDR": 13267,
+        "IP-CIDR6": 12225
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geoip/ru.mrs"
+    },
+    "scaleway@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 22,
+      "format": "mrs",
+      "sha256": "11d3aa0db77b1910aab0bbac8f57ea2ebd891e7e65e32e0de983751525898597",
+      "types": {
+        "IP-CIDR": 18,
+        "IP-CIDR6": 4
+      },
+      "url": "https://github.com/zxc-rv/zkeenip-rulesets/releases/latest/download/scaleway@ipcidr.mrs"
+    },
+    "telegram@domain": {
+      "behavior": "domain",
+      "count": 21,
+      "format": "mrs",
+      "sha256": "ffa4d1d3e8649965e529c1c570d8add75a0d6f70aa8503ece8add841ce48c0e7",
+      "types": {
+        "DOMAIN-SUFFIX": 21
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geosite/telegram.mrs"
+    },
+    "telegram@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 12,
+      "format": "mrs",
+      "sha256": "d121af95b9aeca3d8c29b2112d5e6685b2a6716383df8ae31b5fbb3408c527b3",
+      "types": {
+        "IP-CIDR": 8,
+        "IP-CIDR6": 4
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geoip/telegram.mrs"
+    },
+    "vodafone@domain": {
+      "behavior": "domain",
+      "count": 11,
+      "format": "mrs",
+      "sha256": "e0d2c49382b3de1873974348f46e169615160f5aa08b7645b991c763410ca71c",
+      "types": {
+        "DOMAIN-SUFFIX": 11
+      },
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/meta/geo/geosite/vodafone.mrs"
+    },
+    "vodafone@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 1800,
+      "format": "mrs",
+      "sha256": "be27fd5e697418b4711fa58f49b6f47a539fab3cd6dc91e94b004df0ede7df18",
+      "types": {
+        "IP-CIDR": 1541,
+        "IP-CIDR6": 259
+      },
+      "url": "https://github.com/zxc-rv/zkeenip-rulesets/releases/latest/download/vodafone@ipcidr.mrs"
+    },
+    "white_list@ipcidr": {
+      "behavior": "ipcidr",
+      "count": 5907,
+      "format": "text",
+      "sha256": "fd575d91f4a924b8fce22da3897a4a0f7643cbc680fbb0b35430221174ef0847",
+      "types": {
+        "IP-CIDR": 5907
+      },
+      "url": "https://raw.githubusercontent.com/efremych/mrs-rules/main/ip_cidr/white_list.txt"
+    }
+  },
+  "stash_sha256": "19d2ec387057ab6da215155c61d8bb78e12e573c0e4cc554b34432aa36ad4c63",
+  "threshold": 0.25,
+  "verified_source_baseline": false
+}

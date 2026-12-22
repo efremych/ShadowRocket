@@ -1,0 +1,15 @@
+# NAME: exclude_ads
+# GENERATED: build-rules (do not edit)
+# REPO: https://github.com/efremych/ShadowRocket
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+
+DOMAIN-SUFFIX,ageverif.com
+DOMAIN-SUFFIX,antibot.wildberries.ru
+DOMAIN-SUFFIX,cloudflareinsights.com
+DOMAIN-SUFFIX,counters.booking.com
+DOMAIN-SUFFIX,mc.yandex.ru
+DOMAIN-SUFFIX,ndmdhs.com
+DOMAIN-SUFFIX,pub.network
+DOMAIN-SUFFIX,spac.me
+DOMAIN-SUFFIX,stat.arzamas.academy
