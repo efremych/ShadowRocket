@@ -1,24 +1,24 @@
 # NAME: vodafone
 # AUTHOR: MetaCubeX (converted by efremych)
 # REPO: https://github.com/efremych/ShadowRocket
-# UPDATED: 2026-12-24 10:09:01
+# UPDATED: 2026-12-25 10:29:16
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/vodafone.list + https://github.com/toneywhitez/zkeen_rules/releases/latest/download/vodafone_ips.list
 # DOMAIN: 0
 # DOMAIN-SUFFIX: 11
 # IP-CIDR: 1800
 # TOTAL: 1811
 
+DOMAIN-SUFFIX,myvodafone.com.au
+DOMAIN-SUFFIX,myvodafone.com.ws
+DOMAIN-SUFFIX,vodafone.co.uk
 DOMAIN-SUFFIX,vodafone.com
+DOMAIN-SUFFIX,vodafone.com.au
+DOMAIN-SUFFIX,vodafone.com.tr
 DOMAIN-SUFFIX,vodafone.de
 DOMAIN-SUFFIX,vodafone.it
 DOMAIN-SUFFIX,vodafone.nl
 DOMAIN-SUFFIX,vodafoneziggo.nl
 DOMAIN-SUFFIX,ziggo.nl
-DOMAIN-SUFFIX,myvodafone.com.au
-DOMAIN-SUFFIX,myvodafone.com.ws
-DOMAIN-SUFFIX,vodafone.co.uk
-DOMAIN-SUFFIX,vodafone.com.au
-DOMAIN-SUFFIX,vodafone.com.tr
 IP-CIDR,1.38.0.0/15
 IP-CIDR,1.187.0.0/16
 IP-CIDR,2.18.4.0/22
