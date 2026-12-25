@@ -1,27 +1,17 @@
 # NAME: cdn_merged
 # AUTHOR: efremych (merged from multiple sources)
 # REPO: https://github.com/efremych/ShadowRocket
-# UPDATED: 2026-12-24 11:18:35
+# UPDATED: 2026-12-25 11:34:51
 # SOURCE: akamai, amazon, cdn77, cloudflare, digitalocean, fastly, hetzner, leaseweb, oracle, ovh, scaleway, vodafone, ASN DataWeb
-# DOMAIN: 466
+# DOMAIN: 456
 # IP-CIDR: 14359
 # IP-ASN: 1
-# TOTAL: 14826
+# TOTAL: 14816
 
 # ===== DOMAINS =====
-DOMAIN,d1v5ir2lpwr8os.cloudfront.net
-DOMAIN,d22qjgkvxw22r6.cloudfront.net
-DOMAIN,d25xi40x97liuc.cloudfront.net
-DOMAIN,d27xxe7juh1us6.cloudfront.net
-DOMAIN,dmqdd6hw24ucf.cloudfront.net
 DOMAIN,images-cn-8.ssl-images-amazon.com
 DOMAIN,images-cn.ssl-images-amazon.com
-DOMAIN,images-eu.ssl-images-amazon.com
-DOMAIN,images-fe.ssl-images-amazon.com
-DOMAIN,images-na.ssl-images-amazon.com
-DOMAIN,msh.amazon.co.uk
 DOMAIN,sentry.hetzner.company
-DOMAIN,static.siege-amazon.com
 DOMAIN-SUFFIX,a2z.com
 DOMAIN-SUFFIX,a2z.org.cn
 DOMAIN-SUFFIX,aboutamazon.cn
