@@ -1,12 +1,12 @@
 # NAME: meta
 # AUTHOR: MetaCubeX (converted by efremych)
 # REPO: https://github.com/efremych/ShadowRocket
-# UPDATED: 2026-12-30 10:42:47
+# UPDATED: 2026-12-31 10:45:36
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.list + https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.list
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 555
-# IP-CIDR: 125
-# TOTAL: 681
+# IP-CIDR: 124
+# TOTAL: 680
 
 DOMAIN-SUFFIX,aboutfacebook.com
 DOMAIN-SUFFIX,accessfacebookfromschool.com
@@ -648,8 +648,7 @@ IP-CIDR,2620:0:1c00::/40
 IP-CIDR,2620:10d:c090::/44
 IP-CIDR,2a03:2880::/32
 IP-CIDR,2a03:2887:ff00::/48
-IP-CIDR,2a03:2887:ff05::/48
-IP-CIDR,2a03:2887:ff06::/47
+IP-CIDR,2a03:2887:ff04::/46
 IP-CIDR,2a03:2887:ff09::/48
 IP-CIDR,2a03:2887:ff0a::/48
 IP-CIDR,2a03:2887:ff1b::/48
